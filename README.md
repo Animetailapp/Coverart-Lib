@@ -1,4 +1,4 @@
-# anitail Coverart Library
+# Anitail Coverart Library
 
 Native library for M4A metadata embedding using Bento4.
 
