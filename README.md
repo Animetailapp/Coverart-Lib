@@ -14,7 +14,7 @@ Native library for M4A metadata embedding using Bento4.
 ### As Git Submodule
 
 ```bash
-git submodule add https://github.com/anitailGroup/anitail-coverart-lib.git libs/coverart
+git submodule add https://github.com/Animetailapp/Coverart-Lib.git libs/coverart
 ```
 
 ### In your CMakeLists.txt
@@ -41,3 +41,4 @@ See [bento4/README.md](bento4/README.md) for more details.
 ## Credits
 
 - [Bento4](https://github.com/axiomatic-systems/Bento4) - MP4/MPEG-4 Toolkit
+- [MetrolistGroup](https://github.com/MetrolistGroup/metrolist-coverart-lib) - Original Java implementation
