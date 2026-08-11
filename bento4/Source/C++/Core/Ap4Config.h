@@ -121,12 +121,16 @@
 #endif
 
 /* Android */
-#if defined(ANDROID)
+#if defined(ANDROID) || defined(__ANDROID__)
 #if !defined(AP4_CONFIG_NO_RTTI)
 #define AP4_CONFIG_NO_RTTI
 #endif
 #if !defined(AP4_CONFIG_NO_EXCEPTIONS)
 #define AP4_CONFIG_NO_EXCEPTIONS
+#endif
+#if defined(__ANDROID_API__) && __ANDROID_API__ < 24 && !defined(__LP64__)
+#define AP4_fseek fseek
+#define AP4_ftell ftell
 #endif
 #endif
 
